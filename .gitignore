@@ -1,1 +1,11 @@
-/.DS_Store
+.DS_Store
+
+__pycache__/
+*.py[cod]
+
+task1/modified_xml/
+task2/restructured_dataset/
+task2/yolo_dataset/
+
+*.tmp
+*.log
