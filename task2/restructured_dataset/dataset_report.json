@@ -1,0 +1,33 @@
+{
+  "images": 28,
+  "annotations": 40,
+  "categories": 23,
+  "empty_images": 6,
+  "errors_found": 0,
+  "errors": [],
+  "annotations_by_category": {
+    "aalst_1": 1,
+    "club21_2": 1,
+    "club21_3": 1,
+    "club21_4": 1,
+    "lazada_1": 2,
+    "lazada_2": 2,
+    "lazada_3": 3,
+    "singtel_1": 2,
+    "singtel_2": 2,
+    "singtel_3": 2,
+    "club21_5": 1,
+    "aalst_2": 3,
+    "klarra_1": 2,
+    "klarra_2": 1,
+    "m1_1": 1,
+    "m1_2": 1,
+    "playhood_1": 2,
+    "playhood_2": 1,
+    "playhood_3": 1,
+    "playhood_4": 3,
+    "playhood_5": 5,
+    "something_1": 1,
+    "club21_1": 1
+  }
+}
